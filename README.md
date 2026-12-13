@@ -5,16 +5,18 @@
 <h2 align="center">design files for my opensource every day carry bag</h2>
 <h4 align="center">easy print out on 8.5x11 paper, and designed for leather/canvas</h4>
 
-
+edc_pattern_scan_raw_v1
 ---
 # pices secription
-- back_pannel_v1
-- front_pannel_v1 
-- left_pannel_v1 
-- right_pannel_v1 
-- strap_bottom_v1
-- strap_top_v1 (small)
-- bottom _v1 
+- [x] back_pannel_v1
+- [x] front_pannel_bottom_v1 
+- [x] front_pannel_top_v1 
+- [x] left_pannel_v1 
+- [x] right_pannel_v1 
+- [x] right_pannel_top_triangle_v1 
+- [x] strap_bottom_v1
+- [x] strap_top_v1 (small)
+- [ ] bottom_v1 
 ---
 
 # Installation
@@ -30,6 +32,8 @@ cd orans_edc_bag
 ### -  *[Contributors](#Contributors)*
 ### -  *[License](#License)*
 
+# development log
+![alt text](image.png)
 # Deployment to surge.sh
 ### 
 ```bash
