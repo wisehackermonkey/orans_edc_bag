@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2551 3301" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-8182,-61397)">
+        <g id="pattern2_1_v6" transform="matrix(4.16667,0,0,4.16667,8182.43,61397.6)">
+            <rect x="0" y="0" width="612" height="792" style="fill:none;"/>
+            <g transform="matrix(0.346445,0,0,0.353724,-1517.57,-7297.3)">
+                <rect x="4465" y="20671.3" width="1590" height="2163.71" style="fill:rgb(235,235,235);stroke:black;stroke-width:2.86px;"/>
+            </g>
+            <g transform="matrix(1,0,0,1,-31.8482,1.31041)">
+                <g transform="matrix(0.228987,0,0,0.28219,-2516.98,-17343.8)">
+                    <rect x="12736" y="61508.6" width="928.431" height="1205.42" style="fill:rgb(235,235,235);stroke:black;stroke-width:3.89px;"/>
+                </g>
+                <g transform="matrix(0.24,0,0,0.24,-2667.46,-14748.7)">
+                    <path d="M12778.6,61508.6L13664.4,62925.9" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+                </g>
+            </g>
+            <g transform="matrix(0.24,0,0,0.24,-275.428,-4736.57)">
+                <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">back middle</text>
+            </g>
+            <g transform="matrix(1,0,0,1,61.5534,58.0033)">
+                <g transform="matrix(0.213721,0,0,0.164611,-2401.78,-9601.41)">
+                    <rect x="12736" y="61508.6" width="928.431" height="1205.42" style="fill:rgb(235,235,235);stroke:black;stroke-width:5.24px;"/>
+                </g>
+                <g transform="matrix(0.24,0,0,0.24,-372.103,-14735.4)">
+                    <path d="M3711.26,63579.1L2884.49,64405.8" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

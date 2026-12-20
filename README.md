@@ -16,7 +16,7 @@ edc_pattern_scan_raw_v1
 - [x] right_pannel_top_triangle_v1 
 - [x] strap_bottom_v1
 - [x] strap_top_v1 (small)
-- [ ] bottom_v1 
+- [x] bottom_v1 
 ---
 
 # Installation
@@ -34,6 +34,13 @@ cd orans_edc_bag
 
 # development log
 ![alt text](image.png)
+- v2 20261220
+improvemnt making the bag front pocket assembly's flap have top velcorw for holding
+    - find thoese awesome fancy magnet clips adam savage 30 usd each
+- add seam allouance
+- add key ring strap.
+    - build in retractable key zip puller
+
 # Deployment to surge.sh
 ### 
 ```bash
