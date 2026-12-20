@@ -24,11 +24,20 @@
                 <g transform="matrix(1.46958e-17,-0.24,0.24,1.46958e-17,-13610.3,3147.4)">
                     <path d="M12290.3,57110.2L12998.9,58545" style="fill:none;stroke:black;stroke-width:4.17px;"/>
                 </g>
+                <g transform="matrix(1.46958e-17,-0.24,0.24,1.46958e-17,-13628.3,3129.4)">
+                    <path d="M12290.3,57110.2L12998.9,58545" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+                </g>
                 <g transform="matrix(-0.0624983,-7.65383e-18,7.65383e-18,-0.0624983,316.948,1592.91)">
                     <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">velcro</text>
                 </g>
             </g>
             <g transform="matrix(0.24,0,0,0.24,-2795.8,-15714.8)">
+                <path d="M12282.5,67896.1L12510.8,66360.6" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+            <g transform="matrix(0.24,0,0,0.24,-2795.8,-15714.8)">
+                <path d="M12282.5,67896.1L12510.8,66360.6" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+            <g transform="matrix(0.24,0,0,0.24,-2823.19,-15714.8)">
                 <path d="M12282.5,67896.1L12510.8,66360.6" style="fill:none;stroke:black;stroke-width:4.17px;"/>
             </g>
         </g>

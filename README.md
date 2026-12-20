@@ -40,7 +40,9 @@ improvemnt making the bag front pocket assembly's flap have top velcorw for hold
 - add seam allouance
 - add key ring strap.
     - build in retractable key zip puller
-
+![alt text](image-1.png)
+added corner cuts, and made the top part where the strap attaches better and slimmer. hangs better on the body.
+- changed angle of top pockets to the slant is better for putting phone inside
 # Deployment to surge.sh
 ### 
 ```bash

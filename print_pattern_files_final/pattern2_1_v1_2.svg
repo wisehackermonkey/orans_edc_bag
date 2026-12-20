@@ -7,23 +7,33 @@
             <g transform="matrix(0.27424,0,0,0.329355,-1220.04,-6772.41)">
                 <rect x="4534" y="20605" width="1137" height="1291" style="fill:rgb(235,235,235);stroke:black;stroke-width:3.3px;"/>
             </g>
-            <g transform="matrix(0.192411,0,0,0.241103,-2635.09,-9755.28)">
-                <path d="M16146,40871.6L15437.1,40871.6L15437.1,41577L15625.8,41577C15913.1,41577 16146,41391.2 16146,41161.9C16146,41008.6 16146,40871.6 16146,40871.6Z" style="fill:rgb(235,235,235);stroke:black;stroke-width:4.58px;"/>
+            <g transform="matrix(1,0,0,1,-81.62,5.04)">
+                <g transform="matrix(0.245958,0,0,0.299622,-3380.34,-12023)">
+                    <path d="M16146,40871.6L15437.1,40871.6L15437.1,41577L15739.1,41577C15847,41577 15950.5,41541.8 16026.8,41479.2C16103.1,41416.5 16146,41331.6 16146,41243C16146,41060.6 16146,40871.6 16146,40871.6Z" style="fill:rgb(235,235,235);stroke:black;stroke-width:3.65px;"/>
+                </g>
+                <g transform="matrix(0.192411,0,0,0.241103,-2534.75,-9610.64)">
+                    <path d="M16146,40871.6L15437.1,40871.6L15437.1,41577L15625.8,41577C15913.1,41577 16146,41391.2 16146,41161.9C16146,41008.6 16146,40871.6 16146,40871.6Z" style="fill:rgb(235,235,235);stroke:black;stroke-width:4.58px;"/>
+                </g>
+                <g transform="matrix(0.144014,0,0,0.144014,253.884,-2768.67)">
+                    <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">coin</text>
+                    <text x="1354px" y="21738.8px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">bttm</text>
+                </g>
             </g>
-            <g transform="matrix(0.192411,0,0,0.241103,-2635.09,-9585.2)">
-                <path d="M16146,40871.6L15437.1,40871.6L15437.1,41577L15625.8,41577C15913.1,41577 16146,41391.2 16146,41161.9C16146,41008.6 16146,40871.6 16146,40871.6Z" style="fill:rgb(235,235,235);stroke:black;stroke-width:4.58px;"/>
+            <g transform="matrix(1,0,0,1,-81.62,-206.319)">
+                <g transform="matrix(0.245958,0,0,0.299622,-3380.34,-12023)">
+                    <path d="M16146,40871.6L15437.1,40871.6L15437.1,41577L15739.1,41577C15847,41577 15950.5,41541.8 16026.8,41479.2C16103.1,41416.5 16146,41331.6 16146,41243C16146,41060.6 16146,40871.6 16146,40871.6Z" style="fill:rgb(235,235,235);stroke:black;stroke-width:3.65px;"/>
+                </g>
+                <g transform="matrix(0.192411,0,0,0.241103,-2534.75,-9610.64)">
+                    <path d="M16146,40871.6L15437.1,40871.6L15437.1,41577L15625.8,41577C15913.1,41577 16146,41391.2 16146,41161.9C16146,41008.6 16146,40871.6 16146,40871.6Z" style="fill:rgb(235,235,235);stroke:black;stroke-width:4.58px;"/>
+                </g>
+                <g transform="matrix(0.144014,0,0,0.144014,253.884,-2768.67)">
+                    <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">coin</text>
+                    <text x="1354px" y="21738.8px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">top</text>
+                </g>
             </g>
             <g transform="matrix(0.24,0,0,0.24,-253.116,-4925.8)">
                 <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">cover</text>
                 <text x="1354px" y="21738.8px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">ﬂap</text>
-            </g>
-            <g transform="matrix(0.144014,0,0,0.144014,165.148,-2912.59)">
-                <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">coin</text>
-                <text x="1354px" y="21738.8px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">top</text>
-            </g>
-            <g transform="matrix(0.144014,0,0,0.144014,153.544,-2743.23)">
-                <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">coin</text>
-                <text x="1354px" y="21738.8px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">bttm</text>
             </g>
             <g transform="matrix(1,0,0,1,-0.0946158,0.0412329)">
                 <g transform="matrix(0.334801,0,0,0.270181,-436.985,-5119.28)">
@@ -37,6 +47,18 @@
             </g>
             <g transform="matrix(0.24,0,0,0.24,-4146.34,-13636.8)">
                 <path d="M17373.4,59358.6C17430.4,59322.5 19145,58649.9 19145,58649.9" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+            <g transform="matrix(0.279818,0,0,0.175198,-437.715,-9914.35)">
+                <rect x="1647.79" y="58607" width="405.213" height="485.39" style="fill:rgb(235,235,235);stroke:black;stroke-width:4.28px;"/>
+            </g>
+            <g transform="matrix(0.279818,0,0,0.175198,-239.55,-9913.72)">
+                <rect x="1647.79" y="58607" width="405.213" height="485.39" style="fill:rgb(235,235,235);stroke:black;stroke-width:4.28px;"/>
+            </g>
+            <g transform="matrix(0.24,0,0,0.24,-372.103,-13743)">
+                <path d="M1647.79,58735.5L2120.23,59089.8" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+            <g transform="matrix(0.24,0,0,0.24,-372.103,-13743)">
+                <path d="M2473.48,59092.4L2947,58735.5" style="fill:none;stroke:black;stroke-width:4.17px;"/>
             </g>
         </g>
     </g>
