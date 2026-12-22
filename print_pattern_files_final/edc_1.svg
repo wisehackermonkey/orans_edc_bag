@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2550 3300" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g id="edc1" transform="matrix(4.16667,0,0,4.16667,0,0)">
+        <rect x="0" y="0" width="612" height="792" style="fill:none;"/>
+        <g transform="matrix(1,0,0,1,83.2692,-14.4911)">
+            <g transform="matrix(0.334801,0,0,0.270181,-436.985,-5119.28)">
+                <rect x="1375" y="20573" width="1270" height="1259" style="fill:rgb(235,235,235);stroke:black;stroke-width:3.29px;"/>
+            </g>
+            <g transform="matrix(0.134732,0,0,0.134732,8.07714,-2261.55)">
+                <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">top</text>
+                <text x="1354px" y="21738.8px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">pocket</text>
+                <text x="1354px" y="22148.5px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">1</text>
+            </g>
+        </g>
+        <g transform="matrix(0.24,0,0,0.24,-4062.98,-13651.3)">
+            <path d="M17373.4,59358.6C17430.4,59322.5 19145,58649.9 19145,58649.9" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(6.12323e-17,1,-1,6.12323e-17,459.296,-41.1454)">
+            <g transform="matrix(1.29612e-17,-0.211672,0.172232,1.05462e-17,-10300.3,3402.15)">
+                <rect x="14335" y="60363" width="1607" height="2139.58" style="fill:rgb(235,235,235);stroke:black;stroke-width:5.18px;"/>
+            </g>
+            <g transform="matrix(1.2467e-17,-0.203602,0.203602,1.2467e-17,-4012.75,564.091)">
+                <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">strap</text>
+                <text x="1354px" y="21738.8px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">ﬂap</text>
+            </g>
+            <g transform="matrix(3.18039e-17,-0.519397,0.0757895,4.64077e-18,-4214.92,6474.99)">
+                <rect x="11841" y="56882" width="289" height="342" style="fill:rgb(235,235,235);stroke:black;stroke-width:2.69px;"/>
+            </g>
+            <g transform="matrix(9.00893e-18,-0.147127,0.21614,1.32348e-17,-12131.9,2032)">
+                <rect x="11841" y="56882" width="289" height="342" style="fill:rgb(235,235,235);stroke:black;stroke-width:5.41px;"/>
+            </g>
+            <g transform="matrix(7.20742e-17,-1.17706,0.0705984,4.3229e-18,-3575.28,14305.4)">
+                <rect x="11841" y="56882" width="289" height="342" style="fill:rgb(235,235,235);stroke:black;stroke-width:1.2px;"/>
+            </g>
+            <g transform="matrix(1.46958e-17,-0.24,0.24,1.46958e-17,-13610.3,3147.4)">
+                <path d="M12290.3,57110.2L12998.9,58545" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+            <g transform="matrix(1.46958e-17,-0.24,0.24,1.46958e-17,-13628.3,3129.4)">
+                <path d="M12290.3,57110.2L12998.9,58545" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+            </g>
+            <g transform="matrix(-0.0624983,-7.65383e-18,7.65383e-18,-0.0624983,316.948,1592.91)">
+                <text x="1354px" y="21329px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:396.77px;">velcro</text>
+            </g>
+        </g>
+        <g transform="matrix(0.24,0,0,0.24,-2840.25,-15871.6)">
+            <path d="M12282.5,67896.1L12510.8,66360.6" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(0.24,0,0,0.24,-2840.25,-15871.6)">
+            <path d="M12282.5,67896.1L12510.8,66360.6" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+        <g transform="matrix(0.24,0,0,0.24,-2867.64,-15871.6)">
+            <path d="M12282.5,67896.1L12510.8,66360.6" style="fill:none;stroke:black;stroke-width:4.17px;"/>
+        </g>
+    </g>
+</svg>
